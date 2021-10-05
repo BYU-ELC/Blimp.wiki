@@ -16,3 +16,7 @@ MPU6050 Breakout board Schematic:
 - USB to Serial external board: There is a separate board with a USB end on it and 6 male pins on the other that we used to upload code. When you need to upload a new program, make sure the jumper is on 3.3V
 
 ![usb to serial](https://i.ebayimg.com/images/g/4FwAAOSwpe5gSwGa/s-l1600.png)
+
+Also, Make sure it is pointing this direction:
+
+![usb-to-serial](https://lh3.googleusercontent.com/OZHH84QMlszDdPUlbzO8o8f3EyJHqtQ0uDzwkPoqXigbjD2ge71wVyCBrHW066QUA1RxLmBS_BsmsWL0i6maS_4JAG4t6BmYnl3U67vrpnA2v3E_ijNFG6uqf4CyJG__ezSpIkGdpYi1is7Mx-OQUtv-JNZKAUx1GuQuWiH_9GjMKyeFiDeZz8xrW9pVAotvSRF5-s8GQ0A9UXy28hxUmNTWwvdL6NKmGswZ-FxPWzI_l3vaNvy9oMSA49yeBrT6Qa-1WUWrZj9bao9huio4KowlmwOT1spP3e5YFr8JTLE3gdxmzpiTXuM13eZEiM5Eyrwend2L5EiZ9zqEdWk4V-nHrm_zJCHJW-Y-4FJsOqwat7dxeK8SrTG0QelhDUd0p5UWCP-JcjJo7fy75f83LgB-zzEVm9Cxgj9Ca9vHopD_9y2RrxI1wYs0IhZYM_PrRfSqnBesb67zf7_6xGte5LGQ8v9NKcj6sHLvMtI85XVjooPFHWVINjUB1IRU9gl4AFG2YL5GB1FiRpYxEPbMYbiYRy0hejphYPPHvPtxojoW17Z-bs00TDaBpOBaVwcz7Bx6D6qeRhFFRTIh3a10nhO9r8y2jJbJnxPy4-i0BhIhlq11zg9XfUlQakVYHDEsyvfLHK46pHqN6LGj81QMQ513GmFQxe_hQ1rDOOXBWTF-dvjzyWkiX6UdNqfxhZvFph8E-87Hu-sog48uP5ZAeJkS=w1116-h1486-no?authuser=0)
