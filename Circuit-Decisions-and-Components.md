@@ -2,7 +2,7 @@ The PCB for the blimp is not very complicated. The main components are:
 
 - ESP-WROOM32: The microcontroller with Bluetooth and Wifi capabilities. We did this bare board rather than using the ESP32 dev board to save a significant amount of weight. This led to many unforeseen problems for which we found solutions that can be found in the ESP32 Bare Board Requirements page. 
 
-- L293DD: This is the surface mount version of the L293D Motor Driver. [Datasheet](https://www.st.com/content/ccc/resource/technical/document/datasheet/04/ac/22/f9/20/5d/43/a1/CD00000059.pdf/files/CD00000059.pdf/jcr:content/translations/en.CD00000059.pdf)
+- L293DD: This is the surface-mount version of the L293D Motor Driver. [Datasheet](https://www.st.com/content/ccc/resource/technical/document/datasheet/04/ac/22/f9/20/5d/43/a1/CD00000059.pdf/files/CD00000059.pdf/jcr:content/translations/en.CD00000059.pdf)
 
 - LD1117: This is the voltage Regulator. We got it from the EcEn Shop. Make sure to get the 3.3V version, not the 5V version. They have the same name. [Datasheet](https://www.st.com/resource/en/datasheet/ld1117.pdf)
 
