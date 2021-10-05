@@ -4,7 +4,7 @@ Table of Contents:
 
 - [Photos/Videos of Blimp](https://github.com/BYU-ELC/Blimp/wiki/Blimp-Pictures-&-Videos)
 - [Circuit decisions/ PCB Files](https://github.com/BYU-ELC/Blimp/wiki/Circuit-Decisions-and-PCB-Files)
-- _ESP 32 Bare Board Requirements_
+- [ESP 32 Bare Board Requirements](https://github.com/BYU-ELC/Blimp/wiki/ESP-32-Bare-Board-Requirements)
 - Mylar Baloon instructions
 - Recommended future changes
 
