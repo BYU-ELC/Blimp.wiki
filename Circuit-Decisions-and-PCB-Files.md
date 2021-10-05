@@ -14,4 +14,5 @@ MPU6050 Breakout board Schematic:
 - Reset button and programming switch: There is a button on the PCB that just resets the ESP32, same as on the dev board. There is also a switch that allows you to switch between programming and operating mode. 
 
 - USB to Serial external board: There is a separate board with a USB end on it and 6 male pins on the other that we used to upload code. When you need to upload a new program, make sure the jumper is on 3.3V
-![usb to serial](https://i.ebayimg.com/images/g/4FwAAOSwpe5gSwGa/s-l64.png)
+
+![usb to serial](https://i.ebayimg.com/images/g/4FwAAOSwpe5gSwGa/s-l1600.png)
